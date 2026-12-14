@@ -12,11 +12,11 @@ programs/
   02_gcomp_analysis.sas     G-computation, design-adjusted variance, Rubin's rules, Tables 1-3
   03_validate_robincar.R    R RobinCar results for the first imputed dataset
   03_compare_sas_r.sas      SAS vs R comparison, Table 4
-data/
-  imp1.csv                  first imputed dataset, input to the R validation
-expected/                   results reported in the paper, for checking a rerun
-output/                     created when the programs run (not tracked)
+analysis_mi.csv             all 20 imputed datasets used in the paper
+imp1.csv                    first imputed dataset, input to the R validation
+README.md
 ```
+The programs create data/ and output/ folders when they run; these are not part of the repository.
 
 ## How to run
 
