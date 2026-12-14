@@ -42,10 +42,6 @@ The `data/` and `output/` folders are created automatically.
 
 `03_validate_robincar.R` reads `data/imp1.csv`, which is included in the repository, so the R validation can be run without SAS.
 
-## Checking your results
-
-Compare the CSV files in `output/` with the files of the same name in `expected/`.
-
 ## Requirements
 
 - SAS 9.4M5 or later, with SAS/STAT and SAS/IML. The paper results were produced with SAS 9.4M7.
