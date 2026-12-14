@@ -1,0 +1,401 @@
+USUBJID,STRATUM,ARMCD,BASE,Y
+DUMMY-0001,Stratum 3,Treatment A,61.3,1
+DUMMY-0002,Stratum 4,Placebo,64.7,1
+DUMMY-0003,Stratum 3,Treatment B,44.1,1
+DUMMY-0004,Stratum 2,Treatment B,48.6,0
+DUMMY-0005,Stratum 2,Placebo,55.9,0
+DUMMY-0006,Stratum 1,Treatment C,54.4,1
+DUMMY-0007,Stratum 3,Treatment B,46.9,1
+DUMMY-0008,Stratum 1,Treatment A,66.9,0
+DUMMY-0009,Stratum 1,Treatment A,45.9,1
+DUMMY-0010,Stratum 1,Treatment C,65.6,1
+DUMMY-0011,Stratum 2,Treatment C,55.1,1
+DUMMY-0012,Stratum 4,Treatment A,51.3,0
+DUMMY-0013,Stratum 1,Placebo,61.2,0
+DUMMY-0014,Stratum 1,Placebo,57.2,0
+DUMMY-0015,Stratum 1,Treatment B,42.4,1
+DUMMY-0016,Stratum 4,Placebo,73.1,0
+DUMMY-0017,Stratum 3,Treatment C,52.1,0
+DUMMY-0018,Stratum 4,Treatment B,49.7,1
+DUMMY-0019,Stratum 3,Treatment A,57.6,0
+DUMMY-0020,Stratum 1,Treatment B,46,1
+DUMMY-0021,Stratum 2,Treatment A,61,0
+DUMMY-0022,Stratum 3,Placebo,62.9,0
+DUMMY-0023,Stratum 1,Treatment C,52.1,1
+DUMMY-0024,Stratum 3,Treatment C,54,1
+DUMMY-0025,Stratum 3,Placebo,45.7,0
+DUMMY-0026,Stratum 1,Treatment A,66.1,1
+DUMMY-0027,Stratum 3,Placebo,45.7,1
+DUMMY-0028,Stratum 1,Treatment B,48.1,0
+DUMMY-0029,Stratum 4,Treatment B,59.5,0
+DUMMY-0030,Stratum 3,Treatment C,66.2,0
+DUMMY-0031,Stratum 1,Treatment C,54,1
+DUMMY-0032,Stratum 3,Treatment C,61,1
+DUMMY-0033,Stratum 3,Placebo,58.2,0
+DUMMY-0034,Stratum 3,Treatment A,74.5,0
+DUMMY-0035,Stratum 2,Treatment A,48.2,0
+DUMMY-0036,Stratum 2,Placebo,70.2,0
+DUMMY-0037,Stratum 2,Treatment C,47.3,1
+DUMMY-0038,Stratum 1,Treatment B,47.7,0
+DUMMY-0039,Stratum 1,Placebo,33,0
+DUMMY-0040,Stratum 3,Treatment B,72.5,1
+DUMMY-0041,Stratum 4,Treatment C,74.3,0
+DUMMY-0042,Stratum 2,Treatment B,50,1
+DUMMY-0043,Stratum 4,Treatment C,51,1
+DUMMY-0044,Stratum 4,Treatment A,69.3,0
+DUMMY-0045,Stratum 4,Placebo,69.8,0
+DUMMY-0046,Stratum 2,Treatment B,38.8,1
+DUMMY-0047,Stratum 3,Treatment A,67.6,0
+DUMMY-0048,Stratum 3,Treatment B,51.8,1
+DUMMY-0049,Stratum 4,Treatment B,56.7,1
+DUMMY-0050,Stratum 1,Placebo,49.7,0
+DUMMY-0051,Stratum 3,Treatment C,39.1,1
+DUMMY-0052,Stratum 2,Placebo,69.7,0
+DUMMY-0053,Stratum 4,Placebo,76.2,0
+DUMMY-0054,Stratum 1,Treatment A,36.8,0
+DUMMY-0055,Stratum 4,Treatment A,54.2,1
+DUMMY-0056,Stratum 2,Treatment A,54,0
+DUMMY-0057,Stratum 2,Treatment C,61.7,1
+DUMMY-0058,Stratum 4,Treatment B,40.7,1
+DUMMY-0059,Stratum 3,Treatment A,47.2,0
+DUMMY-0060,Stratum 4,Treatment C,75.1,0
+DUMMY-0061,Stratum 1,Placebo,43.4,0
+DUMMY-0062,Stratum 2,Treatment C,55.5,1
+DUMMY-0063,Stratum 3,Treatment C,58.2,0
+DUMMY-0064,Stratum 3,Placebo,52.5,0
+DUMMY-0065,Stratum 4,Treatment A,66.9,1
+DUMMY-0066,Stratum 2,Treatment B,60.3,1
+DUMMY-0067,Stratum 2,Placebo,51.7,0
+DUMMY-0068,Stratum 2,Treatment A,52.6,0
+DUMMY-0069,Stratum 4,Treatment C,72.2,1
+DUMMY-0070,Stratum 1,Treatment A,58.3,1
+DUMMY-0071,Stratum 2,Treatment C,43.6,1
+DUMMY-0072,Stratum 4,Treatment A,53.4,0
+DUMMY-0073,Stratum 1,Treatment B,56.7,0
+DUMMY-0074,Stratum 3,Treatment A,49.6,0
+DUMMY-0075,Stratum 1,Treatment C,31,1
+DUMMY-0076,Stratum 4,Treatment C,41.7,1
+DUMMY-0077,Stratum 1,Treatment B,57.6,1
+DUMMY-0078,Stratum 4,Placebo,50.4,0
+DUMMY-0079,Stratum 4,Treatment C,55.8,0
+DUMMY-0080,Stratum 1,Treatment C,42.6,0
+DUMMY-0081,Stratum 3,Treatment B,40.4,0
+DUMMY-0082,Stratum 3,Placebo,62.5,0
+DUMMY-0083,Stratum 4,Treatment A,66.5,1
+DUMMY-0084,Stratum 2,Treatment A,46.3,1
+DUMMY-0085,Stratum 1,Treatment A,43.4,1
+DUMMY-0086,Stratum 4,Treatment B,64,1
+DUMMY-0087,Stratum 2,Treatment C,57.7,1
+DUMMY-0088,Stratum 2,Placebo,50.4,1
+DUMMY-0089,Stratum 3,Treatment B,65.3,0
+DUMMY-0090,Stratum 1,Placebo,65.6,0
+DUMMY-0091,Stratum 1,Treatment B,52.7,1
+DUMMY-0092,Stratum 3,Treatment A,57.8,0
+DUMMY-0093,Stratum 3,Placebo,57.3,0
+DUMMY-0094,Stratum 2,Treatment B,48.2,0
+DUMMY-0095,Stratum 1,Treatment A,36.8,1
+DUMMY-0096,Stratum 2,Treatment B,49.2,1
+DUMMY-0097,Stratum 3,Treatment C,47.1,1
+DUMMY-0098,Stratum 1,Treatment C,38.3,1
+DUMMY-0099,Stratum 1,Placebo,54.9,0
+DUMMY-0100,Stratum 3,Treatment B,49.3,1
+DUMMY-0101,Stratum 2,Placebo,55.5,0
+DUMMY-0102,Stratum 2,Treatment A,64.6,0
+DUMMY-0103,Stratum 3,Treatment A,58.5,0
+DUMMY-0104,Stratum 1,Placebo,48.4,0
+DUMMY-0105,Stratum 4,Treatment B,75.1,1
+DUMMY-0106,Stratum 1,Treatment A,47.6,1
+DUMMY-0107,Stratum 1,Treatment C,51,1
+DUMMY-0108,Stratum 4,Placebo,65.6,1
+DUMMY-0109,Stratum 1,Treatment B,49.3,1
+DUMMY-0110,Stratum 2,Treatment A,50.7,0
+DUMMY-0111,Stratum 3,Placebo,52.6,0
+DUMMY-0112,Stratum 1,Treatment A,37,0
+DUMMY-0113,Stratum 1,Placebo,49.2,0
+DUMMY-0114,Stratum 2,Treatment B,52.4,0
+DUMMY-0115,Stratum 4,Treatment C,61.2,0
+DUMMY-0116,Stratum 1,Treatment A,50,1
+DUMMY-0117,Stratum 1,Placebo,56.5,0
+DUMMY-0118,Stratum 2,Treatment B,56.7,0
+DUMMY-0119,Stratum 1,Treatment C,43.2,0
+DUMMY-0120,Stratum 1,Treatment C,48.3,0
+DUMMY-0121,Stratum 3,Treatment B,62.1,0
+DUMMY-0122,Stratum 3,Treatment C,48.9,0
+DUMMY-0123,Stratum 2,Treatment C,62.3,0
+DUMMY-0124,Stratum 1,Treatment B,56.4,1
+DUMMY-0125,Stratum 1,Treatment B,51.5,1
+DUMMY-0126,Stratum 3,Treatment C,45.7,1
+DUMMY-0127,Stratum 3,Treatment A,58.5,0
+DUMMY-0128,Stratum 1,Treatment B,37.1,1
+DUMMY-0129,Stratum 3,Treatment A,63.2,0
+DUMMY-0130,Stratum 2,Placebo,54.9,1
+DUMMY-0131,Stratum 4,Placebo,63.9,1
+DUMMY-0132,Stratum 3,Treatment C,58.9,1
+DUMMY-0133,Stratum 2,Treatment A,63.7,0
+DUMMY-0134,Stratum 1,Treatment B,42.4,1
+DUMMY-0135,Stratum 2,Treatment C,50,1
+DUMMY-0136,Stratum 4,Treatment A,71.5,0
+DUMMY-0137,Stratum 1,Placebo,60.8,0
+DUMMY-0138,Stratum 1,Treatment C,61.5,0
+DUMMY-0139,Stratum 1,Treatment A,38,1
+DUMMY-0140,Stratum 4,Placebo,49.4,0
+DUMMY-0141,Stratum 2,Placebo,47.1,0
+DUMMY-0142,Stratum 2,Treatment C,33.1,1
+DUMMY-0143,Stratum 4,Treatment C,72.4,0
+DUMMY-0144,Stratum 3,Treatment B,65.3,0
+DUMMY-0145,Stratum 3,Placebo,51.4,0
+DUMMY-0146,Stratum 3,Treatment B,54.8,1
+DUMMY-0147,Stratum 2,Treatment B,64.5,1
+DUMMY-0148,Stratum 1,Placebo,48.5,0
+DUMMY-0149,Stratum 2,Placebo,59.9,1
+DUMMY-0150,Stratum 1,Treatment A,39.1,1
+DUMMY-0151,Stratum 1,Treatment C,47.9,1
+DUMMY-0152,Stratum 4,Treatment A,51.6,1
+DUMMY-0153,Stratum 1,Placebo,41.5,1
+DUMMY-0154,Stratum 4,Treatment B,67,0
+DUMMY-0155,Stratum 4,Treatment B,66.4,1
+DUMMY-0156,Stratum 2,Placebo,50.8,0
+DUMMY-0157,Stratum 3,Placebo,45.7,0
+DUMMY-0158,Stratum 3,Treatment B,63.1,0
+DUMMY-0159,Stratum 1,Treatment C,61.9,1
+DUMMY-0160,Stratum 2,Treatment C,51.1,1
+DUMMY-0161,Stratum 1,Treatment A,54.6,0
+DUMMY-0162,Stratum 1,Treatment A,48,1
+DUMMY-0163,Stratum 2,Treatment A,64.1,1
+DUMMY-0164,Stratum 3,Treatment C,62.5,0
+DUMMY-0165,Stratum 1,Placebo,63.8,0
+DUMMY-0166,Stratum 3,Placebo,38.4,0
+DUMMY-0167,Stratum 3,Treatment A,73.9,0
+DUMMY-0168,Stratum 1,Treatment B,63,0
+DUMMY-0169,Stratum 1,Treatment C,59.1,0
+DUMMY-0170,Stratum 2,Treatment B,39.2,0
+DUMMY-0171,Stratum 2,Treatment A,52,0
+DUMMY-0172,Stratum 4,Treatment C,48.5,0
+DUMMY-0173,Stratum 1,Treatment B,46.8,0
+DUMMY-0174,Stratum 3,Placebo,56.1,0
+DUMMY-0175,Stratum 2,Treatment B,44.9,1
+DUMMY-0176,Stratum 2,Treatment B,54,0
+DUMMY-0177,Stratum 3,Treatment C,64.4,0
+DUMMY-0178,Stratum 4,Treatment B,58,1
+DUMMY-0179,Stratum 2,Treatment A,50.5,0
+DUMMY-0180,Stratum 2,Treatment A,55.8,0
+DUMMY-0181,Stratum 1,Placebo,55.8,0
+DUMMY-0182,Stratum 1,Treatment A,36.8,0
+DUMMY-0183,Stratum 3,Treatment A,48.8,1
+DUMMY-0184,Stratum 4,Placebo,65,1
+DUMMY-0185,Stratum 1,Treatment A,52.4,0
+DUMMY-0186,Stratum 4,Treatment C,70.1,0
+DUMMY-0187,Stratum 3,Treatment B,52.8,1
+DUMMY-0188,Stratum 1,Treatment C,46,1
+DUMMY-0189,Stratum 1,Treatment B,53.4,0
+DUMMY-0190,Stratum 1,Treatment C,51.7,0
+DUMMY-0191,Stratum 3,Treatment A,43.6,0
+DUMMY-0192,Stratum 1,Treatment B,61.4,1
+DUMMY-0193,Stratum 3,Treatment B,62.5,0
+DUMMY-0194,Stratum 2,Treatment C,43.8,0
+DUMMY-0195,Stratum 3,Treatment C,44,0
+DUMMY-0196,Stratum 4,Treatment A,42.5,0
+DUMMY-0197,Stratum 1,Placebo,45.4,1
+DUMMY-0198,Stratum 1,Treatment B,52.3,1
+DUMMY-0199,Stratum 4,Treatment A,71.7,0
+DUMMY-0200,Stratum 1,Treatment C,63,0
+DUMMY-0201,Stratum 1,Placebo,37.4,0
+DUMMY-0202,Stratum 2,Placebo,56.9,0
+DUMMY-0203,Stratum 1,Placebo,35.4,1
+DUMMY-0204,Stratum 1,Treatment A,60.1,1
+DUMMY-0205,Stratum 4,Treatment B,57,1
+DUMMY-0206,Stratum 4,Placebo,43.6,0
+DUMMY-0207,Stratum 1,Treatment C,62.4,1
+DUMMY-0208,Stratum 1,Treatment A,56.2,0
+DUMMY-0209,Stratum 2,Placebo,48.8,0
+DUMMY-0210,Stratum 1,Treatment B,45.4,0
+DUMMY-0211,Stratum 3,Treatment A,37.7,0
+DUMMY-0212,Stratum 3,Placebo,65.5,0
+DUMMY-0213,Stratum 4,Placebo,59.7,0
+DUMMY-0214,Stratum 2,Treatment C,63.1,0
+DUMMY-0215,Stratum 1,Placebo,61.9,0
+DUMMY-0216,Stratum 3,Placebo,56.6,0
+DUMMY-0217,Stratum 1,Treatment C,45.3,1
+DUMMY-0218,Stratum 3,Treatment C,56,1
+DUMMY-0219,Stratum 4,Treatment B,67.7,1
+DUMMY-0220,Stratum 3,Treatment B,39.2,0
+DUMMY-0221,Stratum 4,Treatment B,55.5,1
+DUMMY-0222,Stratum 4,Treatment A,63.5,0
+DUMMY-0223,Stratum 3,Treatment A,56.2,0
+DUMMY-0224,Stratum 3,Placebo,44.2,0
+DUMMY-0225,Stratum 2,Treatment A,46.2,1
+DUMMY-0226,Stratum 3,Treatment A,46,0
+DUMMY-0227,Stratum 2,Treatment C,63.5,0
+DUMMY-0228,Stratum 4,Treatment C,62.3,0
+DUMMY-0229,Stratum 3,Treatment C,40.6,0
+DUMMY-0230,Stratum 1,Treatment B,49,0
+DUMMY-0231,Stratum 4,Placebo,47.4,1
+DUMMY-0232,Stratum 2,Treatment C,61.1,0
+DUMMY-0233,Stratum 1,Treatment C,32.1,1
+DUMMY-0234,Stratum 2,Placebo,52.4,0
+DUMMY-0235,Stratum 1,Treatment A,59.2,0
+DUMMY-0236,Stratum 4,Treatment C,53,1
+DUMMY-0237,Stratum 1,Placebo,60.9,0
+DUMMY-0238,Stratum 3,Treatment B,57.2,1
+DUMMY-0239,Stratum 2,Treatment A,69.7,0
+DUMMY-0240,Stratum 1,Treatment B,52,0
+DUMMY-0241,Stratum 4,Treatment A,43.1,1
+DUMMY-0242,Stratum 4,Treatment A,54.3,0
+DUMMY-0243,Stratum 4,Treatment C,74.2,1
+DUMMY-0244,Stratum 3,Placebo,36.3,1
+DUMMY-0245,Stratum 1,Treatment A,52.2,0
+DUMMY-0246,Stratum 3,Treatment B,72.3,1
+DUMMY-0247,Stratum 1,Treatment C,42.1,0
+DUMMY-0248,Stratum 3,Treatment C,52.4,0
+DUMMY-0249,Stratum 4,Placebo,58.5,0
+DUMMY-0250,Stratum 3,Placebo,36.6,1
+DUMMY-0251,Stratum 4,Placebo,56.5,1
+DUMMY-0252,Stratum 3,Placebo,57,0
+DUMMY-0253,Stratum 4,Treatment B,71.6,1
+DUMMY-0254,Stratum 3,Treatment B,65.8,1
+DUMMY-0255,Stratum 4,Treatment C,64.7,1
+DUMMY-0256,Stratum 1,Treatment A,26.8,0
+DUMMY-0257,Stratum 4,Treatment A,59.2,0
+DUMMY-0258,Stratum 3,Treatment C,59.4,0
+DUMMY-0259,Stratum 4,Treatment B,65.7,0
+DUMMY-0260,Stratum 3,Treatment A,63.3,1
+DUMMY-0261,Stratum 3,Treatment B,67.7,0
+DUMMY-0262,Stratum 1,Treatment B,57.2,1
+DUMMY-0263,Stratum 1,Treatment B,50.5,0
+DUMMY-0264,Stratum 3,Treatment A,54.2,0
+DUMMY-0265,Stratum 1,Treatment C,40.2,1
+DUMMY-0266,Stratum 1,Placebo,54.3,0
+DUMMY-0267,Stratum 2,Treatment B,61.5,0
+DUMMY-0268,Stratum 2,Treatment B,39.1,1
+DUMMY-0269,Stratum 1,Treatment A,39.9,1
+DUMMY-0270,Stratum 4,Treatment A,47,0
+DUMMY-0271,Stratum 4,Treatment A,80.7,1
+DUMMY-0272,Stratum 4,Treatment B,49.4,0
+DUMMY-0273,Stratum 3,Treatment C,59.8,0
+DUMMY-0274,Stratum 3,Treatment B,68.6,1
+DUMMY-0275,Stratum 2,Placebo,61.5,0
+DUMMY-0276,Stratum 1,Placebo,63.2,1
+DUMMY-0277,Stratum 3,Treatment C,35.5,1
+DUMMY-0278,Stratum 3,Treatment A,63.7,0
+DUMMY-0279,Stratum 3,Placebo,55.8,1
+DUMMY-0280,Stratum 3,Treatment B,56.1,1
+DUMMY-0281,Stratum 2,Treatment A,44.3,1
+DUMMY-0282,Stratum 2,Treatment B,43.3,0
+DUMMY-0283,Stratum 4,Treatment C,54.1,0
+DUMMY-0284,Stratum 4,Treatment B,68.9,1
+DUMMY-0285,Stratum 1,Placebo,41.5,1
+DUMMY-0286,Stratum 4,Placebo,65.5,0
+DUMMY-0287,Stratum 2,Placebo,47.3,0
+DUMMY-0288,Stratum 4,Treatment C,66.1,0
+DUMMY-0289,Stratum 2,Treatment C,44.5,0
+DUMMY-0290,Stratum 1,Treatment A,52.6,0
+DUMMY-0291,Stratum 1,Treatment B,54.1,1
+DUMMY-0292,Stratum 2,Placebo,46,0
+DUMMY-0293,Stratum 1,Treatment C,60.7,0
+DUMMY-0294,Stratum 3,Placebo,64.7,1
+DUMMY-0295,Stratum 1,Treatment C,41.5,1
+DUMMY-0296,Stratum 1,Treatment B,57.7,1
+DUMMY-0297,Stratum 1,Treatment A,59.2,0
+DUMMY-0298,Stratum 3,Treatment A,56.9,1
+DUMMY-0299,Stratum 1,Placebo,72.2,0
+DUMMY-0300,Stratum 4,Placebo,58.2,1
+DUMMY-0301,Stratum 3,Treatment C,61.7,0
+DUMMY-0302,Stratum 4,Treatment B,70,0
+DUMMY-0303,Stratum 1,Treatment B,59.3,1
+DUMMY-0304,Stratum 1,Placebo,49.2,0
+DUMMY-0305,Stratum 3,Treatment B,35.7,0
+DUMMY-0306,Stratum 3,Treatment C,53.5,0
+DUMMY-0307,Stratum 1,Placebo,56,0
+DUMMY-0308,Stratum 1,Treatment A,51.3,0
+DUMMY-0309,Stratum 4,Treatment B,50.8,1
+DUMMY-0310,Stratum 1,Treatment C,43.1,1
+DUMMY-0311,Stratum 1,Treatment B,47,1
+DUMMY-0312,Stratum 4,Treatment C,48.3,1
+DUMMY-0313,Stratum 1,Treatment C,65.5,1
+DUMMY-0314,Stratum 2,Treatment A,54.8,1
+DUMMY-0315,Stratum 2,Treatment C,58.8,0
+DUMMY-0316,Stratum 1,Treatment A,44.2,0
+DUMMY-0317,Stratum 3,Treatment B,31.3,1
+DUMMY-0318,Stratum 2,Treatment B,50.8,1
+DUMMY-0319,Stratum 1,Placebo,51.3,0
+DUMMY-0320,Stratum 4,Placebo,72.6,0
+DUMMY-0321,Stratum 2,Treatment C,68,0
+DUMMY-0322,Stratum 1,Treatment B,34.9,0
+DUMMY-0323,Stratum 3,Treatment A,60,0
+DUMMY-0324,Stratum 4,Treatment A,49.9,0
+DUMMY-0325,Stratum 2,Treatment B,71.2,1
+DUMMY-0326,Stratum 3,Treatment C,54.6,1
+DUMMY-0327,Stratum 1,Treatment A,51.2,1
+DUMMY-0328,Stratum 2,Treatment A,66.7,0
+DUMMY-0329,Stratum 1,Treatment B,47.6,0
+DUMMY-0330,Stratum 3,Placebo,49.5,0
+DUMMY-0331,Stratum 1,Treatment C,46.9,1
+DUMMY-0332,Stratum 3,Placebo,74.5,0
+DUMMY-0333,Stratum 1,Placebo,53,0
+DUMMY-0334,Stratum 3,Treatment A,62.1,1
+DUMMY-0335,Stratum 3,Treatment A,62.4,0
+DUMMY-0336,Stratum 1,Treatment C,54.1,1
+DUMMY-0337,Stratum 1,Treatment A,41.1,0
+DUMMY-0338,Stratum 1,Treatment A,53.8,0
+DUMMY-0339,Stratum 3,Treatment C,58.2,1
+DUMMY-0340,Stratum 3,Treatment B,60.9,1
+DUMMY-0341,Stratum 3,Treatment C,52.7,0
+DUMMY-0342,Stratum 3,Treatment B,58.5,0
+DUMMY-0343,Stratum 1,Treatment B,52.8,0
+DUMMY-0344,Stratum 1,Treatment B,39.6,0
+DUMMY-0345,Stratum 1,Placebo,29.3,1
+DUMMY-0346,Stratum 2,Treatment B,69.3,0
+DUMMY-0347,Stratum 2,Placebo,51.3,0
+DUMMY-0348,Stratum 4,Treatment A,51.3,1
+DUMMY-0349,Stratum 3,Placebo,58.1,1
+DUMMY-0350,Stratum 2,Placebo,60,1
+DUMMY-0351,Stratum 3,Treatment A,26.3,0
+DUMMY-0352,Stratum 1,Treatment A,48.4,0
+DUMMY-0353,Stratum 1,Treatment C,59.3,1
+DUMMY-0354,Stratum 4,Placebo,37,1
+DUMMY-0355,Stratum 2,Treatment C,44.1,1
+DUMMY-0356,Stratum 4,Treatment C,57.1,1
+DUMMY-0357,Stratum 1,Treatment C,39,0
+DUMMY-0358,Stratum 3,Placebo,56.7,0
+DUMMY-0359,Stratum 1,Placebo,48.1,1
+DUMMY-0360,Stratum 3,Treatment B,82.8,0
+DUMMY-0361,Stratum 2,Treatment A,53.6,1
+DUMMY-0362,Stratum 3,Treatment C,66.2,0
+DUMMY-0363,Stratum 1,Placebo,49.9,0
+DUMMY-0364,Stratum 2,Treatment B,57.2,0
+DUMMY-0365,Stratum 3,Treatment B,64.7,1
+DUMMY-0366,Stratum 1,Treatment B,40.3,0
+DUMMY-0367,Stratum 4,Placebo,68.3,0
+DUMMY-0368,Stratum 2,Treatment B,28.9,0
+DUMMY-0369,Stratum 3,Placebo,46.3,0
+DUMMY-0370,Stratum 2,Treatment C,54.1,0
+DUMMY-0371,Stratum 2,Treatment C,60.8,1
+DUMMY-0372,Stratum 4,Treatment A,63,0
+DUMMY-0373,Stratum 3,Treatment A,58.3,0
+DUMMY-0374,Stratum 1,Treatment C,47.8,1
+DUMMY-0375,Stratum 1,Placebo,40.8,1
+DUMMY-0376,Stratum 2,Placebo,46.8,1
+DUMMY-0377,Stratum 3,Treatment C,43,1
+DUMMY-0378,Stratum 3,Treatment A,54.9,0
+DUMMY-0379,Stratum 1,Treatment B,25,0
+DUMMY-0380,Stratum 4,Treatment C,59,1
+DUMMY-0381,Stratum 2,Treatment A,69.9,1
+DUMMY-0382,Stratum 3,Placebo,54.7,0
+DUMMY-0383,Stratum 4,Treatment B,47,0
+DUMMY-0384,Stratum 1,Treatment A,38,1
+DUMMY-0385,Stratum 1,Treatment C,37,1
+DUMMY-0386,Stratum 3,Treatment C,51.9,1
+DUMMY-0387,Stratum 2,Placebo,45.3,0
+DUMMY-0388,Stratum 1,Treatment A,53.3,1
+DUMMY-0389,Stratum 1,Placebo,41.4,1
+DUMMY-0390,Stratum 2,Treatment A,66.5,0
+DUMMY-0391,Stratum 4,Treatment B,65.5,1
+DUMMY-0392,Stratum 3,Treatment A,68.2,0
+DUMMY-0393,Stratum 3,Treatment C,59.6,1
+DUMMY-0394,Stratum 3,Treatment B,75.9,0
+DUMMY-0395,Stratum 3,Treatment B,57,1
+DUMMY-0396,Stratum 3,Placebo,54.3,1
+DUMMY-0397,Stratum 3,Treatment A,45.4,0
+DUMMY-0398,Stratum 2,Treatment C,60.6,1
+DUMMY-0399,Stratum 4,Treatment C,58.2,0
+DUMMY-0400,Stratum 1,Treatment A,36.8,1
